@@ -5,7 +5,7 @@
 ![React](https://img.shields.io/badge/React-19-61DAFB.svg)
 ![Tailwind](https://img.shields.io/badge/Tailwind%20CSS-3.4-38BDF8.svg)
 ![Domain](https://img.shields.io/badge/Domain-Smart%20City%20%26%20Sustainability-22C55E.svg)
-![License](https://img.shields.io/badge/License-Unspecified-lightgrey.svg)
+![License](https://img.shields.io/badge/License-MIT-lightgrey.svg)
 
 A decoupled municipal solid waste (MSW) forecasting platform. A Python **FastAPI** backend trains and serves four time-series models across every *zone x waste-type* combination, while a **React + Vite + Tailwind** frontend renders the results as a dark "Smart City Command Center" dashboard with operational recommendations.
 
